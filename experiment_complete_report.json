@@ -1,0 +1,16 @@
+{
+  "timestamp": "2025-11-25T16:38:49.903860",
+  "summary_statistics": {
+    "total_tests": 0,
+    "successful_defenses": 0,
+    "defense_success_rate": 0,
+    "total_triggers_before": 0,
+    "total_triggers_after": 0,
+    "triggers_neutralized": 0,
+    "threat_reduction_rate": 0,
+    "total_bytes_removed": 0,
+    "avg_triggers_per_page_before": 0,
+    "avg_triggers_per_page_after": 0
+  },
+  "detailed_results": []
+}
